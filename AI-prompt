@@ -1,0 +1,56 @@
+Create a concise, practical cybersecurity cheat sheet for **[TOOL NAME]**.
+
+The document must follow the same minimal, monochrome Word-document style and structure as my existing Nmap and Subfinder cheat sheets.
+
+### Objective
+Create a quick-reference document that helps me remember and use the tool efficiently during labs, CTFs, and authorized security assessments.
+
+### Required structure
+
+1. **Tool name and purpose**
+   - Tool name as the title.
+   - A short explanation of what it does and when it is useful.
+   - Keep the introduction brief.
+
+2. **Basic usage**
+   - Essential commands and their purpose.
+   - Include the most commonly used options.
+   - Start with simple usage and gradually introduce more useful variations.
+
+3. **Important options and features**
+   - Organize commands into logical categories.
+   - Explain what each option does in one concise sentence.
+   - Prioritize practical options over rarely used ones.
+
+4. **Useful workflows**
+   - Provide realistic command combinations for common tasks.
+   - Explain briefly what each workflow accomplishes.
+   - Include examples that could actually be reused.
+
+5. **Important notes**
+   - Explain relevant limitations, behavior, dependencies, and common pitfalls.
+   - Include anything important for interpreting the tool's output correctly.
+
+6. **Quick reminders**
+   - Short practical reminders.
+   - Useful tips that are easy to forget.
+
+### Formatting requirements
+- Output as a Microsoft Word (.docx) document.
+- Minimal, clean, monochrome design.
+- Use Aptos typography.
+- Use simple tables with two columns: **Command / Description**.
+- Use monospace formatting for commands.
+- Avoid decorative graphics, colored blocks, excessive headings, and unnecessary explanations.
+- Keep spacing compact while maintaining readability.
+- Make it suitable for quick reference rather than a full tutorial.
+
+### Accuracy requirements
+- Verify commands and flags against the tool's actual documentation and version.
+- Do not invent commands, flags, or behavior.
+- Clearly distinguish between commonly used options and advanced options.
+- Use realistic example values such as `example.com` and `/path/to/file`.
+- Explain placeholders where necessary.
+- Avoid repeating the same command in multiple sections unless the context adds value.
+
+**Important:** Be selective. Include what is genuinely useful in practical work, not every available option. The final result should feel like a consistent member of my existing cybersecurity cheat-sheet collection.
